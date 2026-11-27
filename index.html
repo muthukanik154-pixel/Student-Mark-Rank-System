@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Mark & Rank Entry System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>STUDENT MARK & RANK ENTRY SYSTEM</h1>
+
+    <h2>Student Details</h2>
+
+    <label>Select Student:</label>
+    <select id="student" onchange="fillDetails()">
+        <option value="">Select Student</option>
+    </select>
+
+    <br><br>
+
+    <label>Student Name:</label>
+    <input type="text" id="studentName" readonly>
+
+    <br><br>
+
+    <label>Register Number:</label>
+    <input type="text" id="regNo" readonly>
+
+    <br><br>
+
+    <label>Department:</label>
+    <input type="text" id="department"
+           value="Computer Science" readonly>
+
+    <h2>Subject Marks</h2>
+
+    <label>Tamil:</label>
+    <input type="number" id="tamil" readonly>
+
+    <br><br>
+
+    <label>English:</label>
+    <input type="number" id="english" readonly>
+
+    <br><br>
+
+    <label>Computer Science:</label>
+    <input type="number" id="computer" readonly>
+
+    <br><br>
+
+    <label>Mathematics:</label>
+    <input type="number" id="maths" readonly>
+
+    <br><br>
+
+    <label>Computer Networks:</label>
+    <input type="number" id="networks" readonly>
+
+    <br><br>
+
+    <button type="button" onclick="calculateMarks()">
+        Calculate Marks & Rank
+    </button>
+
+    <h2>Student Result</h2>
+
+    <div id="result"></div>
+
+    <div id="shareSection">
+
+        <h2>Share Student Result</h2>
+
+        <label>Email ID:</label>
+        <input type="email" id="shareEmailId"
+               placeholder="Enter email address">
+
+        <button type="button" onclick="shareByEmail()">
+            Share through Email
+        </button>
+
+        <br><br>
+
+        <label>WhatsApp Number:</label>
+        <input type="tel" id="sharePhone"
+               placeholder="Enter number with country code">
+
+        <button type="button" onclick="shareByWhatsApp()">
+            Share through WhatsApp
+        </button>
+
+        <br><br>
+
+        <button type="button" onclick="downloadResultPDF()">
+            Download Result PDF
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
